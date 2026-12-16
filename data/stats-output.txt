@@ -1,0 +1,5 @@
+jobs: 140 (139 merged, 1 skipped, 17 of them revision jobs)
+finished on Qwen4-Max: 129   finished on GLM-5.4: 10   fallback events: 10
+minutes per job (all its runs): median 22.4, mean 24.4, p90 40.3, max 77.3
+tool calls per job (all its runs): median 71, mean 77.8, max 236
+wall clock: 2026-12-16 11:37Z to 2026-12-16 20:13Z = 8 h 35 min

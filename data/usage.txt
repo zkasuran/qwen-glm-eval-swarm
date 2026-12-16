@@ -1,0 +1,1 @@
+TOTAL steps 9012  tools 10893  input 19.24M  output 11.69M  cached 973.24M  cost $184.99  provider retries 6
