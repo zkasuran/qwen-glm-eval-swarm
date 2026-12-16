@@ -26,6 +26,7 @@ A repeatable way to turn one model account into a reviewed dataset factory: a ru
 ## What you need
 
 - opencode v2.4.2 or newer, git and Python 3.
+- The companion files from https://github.com/zkasuran/qwen-glm-eval-swarm (clone it and run every command below from its folder).
 - A GMI Cloud API key from the GMI console, exported in your shell and kept out of files:
 
 ```bash
@@ -166,6 +167,8 @@ What we did not check:
 - **One day, one run.** The numbers are from 16 December 2026 and we have not repeated the run.
 
 ## Files
+
+Everything is in https://github.com/zkasuran/qwen-glm-eval-swarm under the Apache-2.0 license:
 
 - `config/opencode.json`: the exact provider block tested in a clean environment (key from the environment).
 - `data/jobs.csv`: one row per job of the run (status, model it finished on, minutes, tool calls, start and merge time).
